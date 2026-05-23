@@ -1,0 +1,258 @@
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+
+nav {
+    background-color: #1a73e8;
+    color: white;
+    padding: 14px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .logo {
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+nav .nav-liens a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.95em;
+    transition: background 0.2s;
+}
+
+nav .nav-liens a:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+nav .nav-liens a.actif {
+    background-color: rgba(255,255,255,0.3);
+    font-weight: bold;
+}
+
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 1.6em;
+    margin-bottom: 25px;
+    color: #1a73e8;
+    border-left: 4px solid #1a73e8;
+    padding-left: 12px;
+}
+
+
+form .champ {
+    margin-bottom: 18px;
+}
+
+form .champ label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+form .champ input,
+form .champ textarea,
+form .champ select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+form .champ input:focus,
+form .champ textarea:focus,
+form .champ select:focus {
+    border-color: #1a73e8;
+    outline: none;
+}
+
+
+.btn-ajouter {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 1em;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-ajouter:hover {
+    background-color: #1558b0;
+}
+
+
+.succes {
+    background-color: #e6f4ea;
+    border: 1px solid #34a853;
+    color: #2d7a3a;
+    padding: 12px 18px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.erreur {
+    background-color: #fce8e6;
+    border: 1px solid #ea4335;
+    color: #c5221f;
+    padding: 12px 18px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+
+.form-recherche {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.form-recherche input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    min-width: 200px;
+}
+
+.form-recherche input:focus {
+    border-color: #1a73e8;
+    outline: none;
+}
+
+.btn-recherche {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background 0.2s;
+}
+
+.btn-recherche:hover {
+    background-color: #1558b0;
+}
+
+.btn-reset {
+    background-color: #ea4335;
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 0.9em;
+    transition: background 0.2s;
+}
+
+.btn-reset:hover {
+    background-color: #c5221f;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+thead {
+    background-color: #1a73e8;
+    color: white;
+}
+
+thead th {
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.95em;
+}
+
+tbody tr {
+    border-bottom: 1px solid #f0f0f0;
+    transition: background 0.15s;
+}
+
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: #f5f9ff;
+}
+
+tbody td {
+    padding: 12px 16px;
+    font-size: 0.95em;
+    vertical-align: top;
+}
+
+
+.statut {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+
+.statut-en-attente {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+
+.statut-en-cours {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+
+.statut-livré {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+
+.aucun-resultat {
+    text-align: center;
+    color: #888;
+    font-size: 1.1em;
+    margin-top: 40px;
+}
+
+.nb-resultats {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 12px;
+}
